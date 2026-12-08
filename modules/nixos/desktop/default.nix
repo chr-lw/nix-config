@@ -18,6 +18,7 @@
     nodejs-slim # Needed for the Copilot extension in IntelliJ and possibly VS Code
     python314
     jellyfin-desktop
+    tutanota-desktop
   ];
 
   fonts = {
