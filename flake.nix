@@ -3,13 +3,13 @@
 
   inputs = {
     # Base channel. Change to "github:NixOS/nixpkgs/nixos-26.11" once that branch exists.
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     # Source for pkgs.unstable.* (VS Code and a few others). Stays on unstable.
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     home-manager = {
-      url = "github:nix-community/home-manager";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
