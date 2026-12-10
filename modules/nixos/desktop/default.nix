@@ -19,7 +19,14 @@
     jellyfin-desktop
     tutanota-desktop
     helixnotes
-    rstudio
+    (rstudioWrapper.override {
+      packages = with pkgs.rPackages; [
+        markovchain
+        expm
+        mvtnorm
+        ggplot2
+      ];
+    })
   ];
 
   fonts = {
