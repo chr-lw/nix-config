@@ -30,7 +30,7 @@
     freshrss = {
       enable = true;
       host = "freshrss.precision.home.arpa";
-      baseUrl = "https://freshrss.precision.home.arpa";
+      baseUrl = "freshrss.precision.home.arpa";
     };
 
     homer = {

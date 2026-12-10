@@ -19,6 +19,7 @@
     jellyfin-desktop
     tutanota-desktop
     helixnotes
+    rstudio
   ];
 
   fonts = {

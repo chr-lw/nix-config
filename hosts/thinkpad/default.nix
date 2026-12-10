@@ -89,6 +89,7 @@
 
   services.flatpak.enable = true;
 
+  # Set CapsLock to Ctrl when held and Esc when pressed
   services.keyd = {
     enable = true;
     keyboards.default = {
